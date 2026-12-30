@@ -1,3 +1,20 @@
+# CX has moved to skycoin/skycoin-cx
+
+> **This repository is deprecated.** CX continues in
+> **[skycoin/skycoin-cx](https://github.com/skycoin/skycoin-cx)**, which holds
+> the history of this repository too. Nothing is changed or fixed here any more.
+
+- **Install:** follow the [README of skycoin-cx](https://github.com/skycoin/skycoin-cx#install).
+- **Move a program:** run it with the new `cx`. The compiler lists what must
+  change. See [Moving from skycoin/cx](https://github.com/skycoin/skycoin-cx/blob/main/docs/MigrationFromSkycoinCx.md).
+- **Issues and pull requests:** open them in
+  [skycoin-cx](https://github.com/skycoin/skycoin-cx/issues). Open issues that
+  still applied in November 2026 were filed again there.
+
+The text below describes the last release here, 0.8.0 of March 2021.
+
+---
+
 ![cx logo](https://user-images.githubusercontent.com/26845312/32426758-2a4bbb00-c282-11e7-858e-a1eaf3ea92f3.png)
 
 # CX Programming Language
